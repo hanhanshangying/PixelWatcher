@@ -1,6 +1,6 @@
 # PixelWatcher V3.0.0
 
-PixelWatcher 是一款基于 **Qt 5.15** 的轻量级图像查看与分析工具，参照 Visual Studio 插件 Image Watch 的设计理念，在 [PixViewer V2.2.0](https://github.com/xiaoguo1417/PixViewer) 基础上全面重构。
+PixelWatcher 是一款基于 **Qt 5.15** 的轻量级图像查看与分析工具，参照 Visual Studio 插件 Image Watch 的设计理念，在 [PixViewer V2.0.0](https://github.com/xiaoguo1417/PixViewer) 基础上全面重构。
 
 针对图像处理领域的像素级查看需求，提供高倍缩放下的灰度值显示、ROI 区域截取、双图对比、图像统计信息等功能，适用于算法调试、图像质量评估等场景。
 
@@ -101,7 +101,7 @@ PixelWatcher/
 
 1. 克隆仓库：
    ```bash
-   git clone https://github.com/hanhanshangying/PixelWatcher.git
+   git clone https://github.com/hanshangying/PixelWatcher.git
    ```
 
 2. 用 Visual Studio 打开 `PixelWatcher.sln`
@@ -134,7 +134,7 @@ PixelWatcher/
 
 ## 致谢
 
-- 原始项目 [PixViewer V2.2.0](https://github.com/xiaoguo1417/PixViewer)
+- 原始项目 [PixViewer V2.0.0](https://github.com/xiaoguo1417/PixViewer)
 
 ## 开源协议
 
